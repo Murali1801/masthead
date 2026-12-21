@@ -21,13 +21,13 @@
     "examples": "node bin/masthead.mjs examples/murali/configs --out examples/murali"
   },
   "dependencies": {
-    "opentype.js": "^2.0.0"
+    "opentype.js": "^2.0.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "fast-xml-parser": "^5.12.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
